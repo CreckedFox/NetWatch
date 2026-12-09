@@ -1,0 +1,27 @@
+#!/sbin/openrc-run
+# SPDX-License-Identifier: GPL-2.0-only
+
+description="Netwatch network monitor"
+command=/usr/local/bin/netwatch
+command_args="daemon ${netwatch_args:-}"
+command_user="netwatch:netwatch"
+supervisor=supervise-daemon
+respawn_delay=3
+respawn_max=5
+respawn_period=60
+error_log="/var/log/netwatch.log"
+if [ "${netwatch_ambient:-no}" = yes ]; then
+	capabilities="^cap_net_raw"
+fi
+umask=022
+
+depend() {
+	need localmount
+	use net logger
+	after firewall
+}
+
+start_pre() {
+	checkpath -d -m 0755 -o netwatch:netwatch /run/netwatch /var/lib/netwatch || return 1
+	checkpath -f -m 0640 -o netwatch:netwatch "$error_log"
+}
