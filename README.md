@@ -2,15 +2,18 @@
 
 <p align="center"><strong>A terminal dashboard for Linux network monitoring</strong></p>
 
+
+
+
 <p align="center">
   <img alt="Platform: Linux x86-64" src="https://img.shields.io/badge/Platform-Linux_x86--64-20252D?style=flat-square">
   <img alt="Language: Go" src="https://img.shields.io/badge/Language-Go-007D9C?style=flat-square">
   <a href="COPYING"><img alt="License: GPL-2.0-only" src="https://img.shields.io/badge/License-GPL--2.0--only-20252D?style=flat-square"></a>
 </p>
 
-
-
-<p align="center"><sub>Overview in demo mode. IPv4 is cyan, IPv6 is violet, and the line turns red at zero during an outage.</sub></p>
+<p align="center">
+  <img src="docs/interface.png" alt="Netwatch Overview in demo mode, showing gateway and Internet probe results, interface traffic, and separate IPv4 and IPv6 latency graphs" width="900">
+</p>
 
 Netwatch shows gateway and Internet reachability, latency, jitter, packet loss, interface traffic, and LAN devices in one terminal. A single background daemon gathers the measurements. The dashboard and desktop panel both read its results.
 
