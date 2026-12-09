@@ -8,9 +8,7 @@
   <a href="COPYING"><img alt="License: GPL-2.0-only" src="https://img.shields.io/badge/License-GPL--2.0--only-20252D?style=flat-square"></a>
 </p>
 
-<p align="center">
-  <img src="docs/interface.png" alt="Netwatch Overview in demo mode, showing gateway and Internet probe results, interface traffic, and separate IPv4 and IPv6 latency graphs" width="900">
-</p>
+
 
 <p align="center"><sub>Overview in demo mode. IPv4 is cyan, IPv6 is violet, and the line turns red at zero during an outage.</sub></p>
 
